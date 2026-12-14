@@ -1,0 +1,15 @@
+* filter=git-crypt diff=git-crypt
+.gitattributes !filter !diff
+.gitignore !filter !diff
+README* !filter !diff
+LICENSE* !filter !diff
+docs/** !filter !diff
+screenshots/** !filter !diff
+*.png !filter !diff
+screenshot-* !filter !diff
+requirements*.txt !filter !diff
+install*.sh !filter !diff
+Install*.ps1 !filter !diff
+integrate-kde.sh !filter !diff
+run-linux.sh !filter !diff
+run-windows.bat !filter !diff
